@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a {
+            width: 800px;
+            height: 450px;
+            border: 1px solid;
+            background-image: url(img2.avif);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-top: 80px;
+            margin-left: 140px;
+        
+        }
+        p
+        {
+            width:300px;
+            height:300px;
+            margin-left: 370px;
+            margin-top: -180px;
+        
+        }
+        h1{
+            margin-top: -120px;
+            margin-left: 80px;
+            
+        }
+        h
+        {
+            margin-left: 90px;
+        }
+        h2{
+            margin-left: 380px;
+            margin-top: -70px;
+            color: blueviolet;
+        }
+        span
+        {
+            margin-left:20px;
+        }
+            
+        </style>
+</head>
+
+<body>
+    <div class="a">
+        <div >
+        <img src="abj1.jpg" alt="" width="200px" height="200px">
+         </div>
+         <p>Dr. A.P.J. Abdul Kalam (1931–2015) was an eminent Indian aerospace scientist and statesman who served as the 11th President of India (2002–2007). Known as the "Missile Man of India" for his pivotal role in developing ballistic missiles and satellite launch vehicles (SLV-III), he was awarded the Bharat Ratna 1997. </p>
+         <h1>A.P.J Abdul Kalam</h1>
+         <h>Scientist and former President of India</h>
+         <h2>Github <span>Medium</span></h2>
+
+
+    </div>
+
+</body>
+
+</html>
